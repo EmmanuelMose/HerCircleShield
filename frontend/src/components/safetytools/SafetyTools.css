@@ -1,0 +1,18 @@
+.tools-container {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.tools-container h3 {
+  margin-top: 0;
+}
+
+.tools-container ul {
+  padding-left: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}

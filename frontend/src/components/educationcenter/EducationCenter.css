@@ -1,0 +1,18 @@
+.edu-container {
+  padding: 15px;
+  background: #e9ecef;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.edu-container h3 {
+  margin-top: 0;
+}
+
+.edu-container ul {
+  padding-left: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}

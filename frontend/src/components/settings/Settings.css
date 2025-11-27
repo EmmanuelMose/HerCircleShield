@@ -1,0 +1,13 @@
+.settings-container {
+  padding: 15px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+}
+
+.settings-container label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}

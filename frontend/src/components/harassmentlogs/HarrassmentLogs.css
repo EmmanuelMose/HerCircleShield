@@ -1,0 +1,17 @@
+.logs-container {
+  padding: 15px;
+  border-radius: 10px;
+  background: #f1f3f5;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.logs-container ul {
+  padding-left: 15px;
+  font-size: 14px;
+}
+
+.logs-container p {
+  font-size: 14px;
+}
